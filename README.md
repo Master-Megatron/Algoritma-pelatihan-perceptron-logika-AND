@@ -1,0 +1,1 @@
+# Algoritma-pelatihan-perceptron-logika-AND
